@@ -145,7 +145,10 @@ public class PlayerMovement : MonoBehaviour
         {
             state = MovementState.crouching;
             moveSpeed = crouchSpeed;
-            Goop += 5;
+            if(Goop < MaxGoop)
+            {
+                Goop += 30 * Time.deltaTime;
+            }
         }
 
 
